@@ -2,17 +2,25 @@
 
 ## Resources
 
-#### Firefox default styles
+#### Browsers default styles
 
-- [`html.css`](https://github.com/mozilla-firefox/firefox/blob/main/layout/style/res/html.css)
-- [`ua.css`](https://github.com/mozilla-firefox/firefox/blob/main/layout/style/res/ua.css)
-- [`plaintext.css`](https://github.com/mozilla-firefox/firefox/blob/main/layout/style/res/plaintext.css)
-- [`svg.css`](https://github.com/mozilla-firefox/firefox/blob/main/layout/svg/svg.css)
+- [**Chrome** | `html.css`](https://chromium.googlesource.com/chromium/src/+/refs/heads/main/third_party/blink/renderer/core/html/resources/html.css)
+
+* [**Firefox** | `html.css`](https://github.com/mozilla-firefox/firefox/blob/main/layout/style/res/html.css)
+* [**Firefox** | `svg.css`](https://github.com/mozilla-firefox/firefox/blob/main/layout/svg/svg.css)
+* [**Firefox** | `ua.css`](https://github.com/mozilla-firefox/firefox/blob/main/layout/style/res/ua.css)
+* [**Firefox** | `plaintext.css`](https://github.com/mozilla-firefox/firefox/blob/main/layout/style/res/plaintext.css)
+
+- [**WebKit** | `html.css`](https://github.com/WebKit/WebKit/blob/main/Source/WebCore/css/html.css)
+- [**WebKit** | `svg.css`](https://github.com/WebKit/WebKit/blob/main/Source/WebCore/css/svg.css)
+
+###
 
 ## Prior Art
 
 #### Reset
 
+- https://vale.rocks/posts/css-reset
 - https://jakelazaroff.com/words/my-modern-css-reset/
 - https://github.com/fokus-dev/uaplus/blob/main/uaplus.css
 - https://piccalil.li/blog/a-more-modern-css-reset/
