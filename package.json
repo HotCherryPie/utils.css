@@ -31,10 +31,10 @@
     "./normalize": "./lib/normalize/index.css"
   },
   "devDependencies": {
-    "@(67)/configs.js": "github:HotCherryPie/configs.js.git#v0.0.0-alpha-22",
-    "@types/node": "~24.13.2",
-    "eslint": "~10.6.0",
-    "prettier": "~3.9.4",
+    "@(67)/configs.js": "github:HotCherryPie/configs.js.git#v0.0.0-alpha-28",
+    "@types/node": "~26.5.1",
+    "eslint": "~10.10.0",
+    "prettier": "~3.9.6",
     "typescript": "~6.0.3"
   }
 }
