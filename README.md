@@ -33,6 +33,8 @@
 
 #### Normalize
 
+- https://vale.rocks/posts/css-reset
+- https://fokus.dev/tools/uaplus/
 - https://x.com/csswizardry/status/1717841334462005661
 - https://youtu.be/345V2MU3E_w
 - https://youtu.be/eWmDW4zEXt4

@@ -25,7 +25,7 @@
 }
 
 /* Inherited */
-/* Cant be moved to html styles, because `all: unset` applies to all elements
+/* Can't be moved to html styles, because `all: unset` applies to all elements
  *  so should this styles too.
  */
 *,
@@ -50,7 +50,6 @@ li,
 audio,
 canvas,
 embed,
-fencedframe,
 frame,
 iframe,
 img,
@@ -72,6 +71,10 @@ video {
    *  feature described above!
    */
   display: block;
+
+  &:not([fill]) {
+    fill: currentColor;
+  }
 }
 
 /* All visible replaced elements
@@ -80,7 +83,6 @@ video {
 audio[controls],
 canvas,
 embed,
-fencedframe,
 frame,
 iframe,
 img,
@@ -94,7 +96,7 @@ video {
   max-inline-size: 100%;
   max-block-size: 100%;
 
-  /* Has no effect on <iframe>, <embed>, and <fencedframe> elements */
+  /* Has no effect on <iframe>, <embed>, and elements */
   object-fit: contain;
 }
 
@@ -135,6 +137,10 @@ input {
   &:placeholder-shown {
     text-overflow: ellipsis;
   }
+}
+
+textarea {
+  resize: vertical;
 }
 
 /**** Do not include this! ****/

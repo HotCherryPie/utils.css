@@ -7,6 +7,9 @@
 
 /* Consider:
  * -webkit-touch-callout:none
+ * line-height: 1.4
+ *
+ * p, blockquote, q, figcaption, li { hanging-punctuation: first allow-end last; }
  */
 
 html {

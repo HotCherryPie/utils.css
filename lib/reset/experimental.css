@@ -9,7 +9,6 @@
 audio[controls],
 canvas,
 embed,
-fencedframe,
 frame,
 iframe,
 img,
@@ -24,6 +23,7 @@ video {
   width: attr(width type(<length> | <percentage>), attr(width px, stretch));
 }
 
+/* TODO: consider move to main styles under `*` selector */
 input:not(
   [type='checkbox'],
   [type='file'],
@@ -31,7 +31,8 @@ input:not(
   [type='radio'],
   [type='range']
 ) {
-  font: inherit;
+  font: inherit; /* TODO: Consider move to reset styles */
+
   letter-spacing: inherit; /* Not included in `font` property */
   word-spacing: inherit; /* Not included in `font` property */
 }
