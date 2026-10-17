@@ -2,7 +2,6 @@
 
 /* Useful links:
  * - https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/system-color
- *
  */
 
 /* Consider:
@@ -20,12 +19,6 @@ html {
 code,
 pre {
   font-family: monospace;
-}
-
-code,
-pre,
-a {
-  font-variant-emoji: text;
 }
 
 a {
