@@ -52,8 +52,8 @@ sub {
 }
 
 :not(
-  textarea,
   [contenteditable],
+  textarea,
   input:where(
     [type='email'],
     [type='number'],
